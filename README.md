@@ -7,7 +7,7 @@
 ### What I'm Building & Working On
 - 🔭 **Embedded Hardware:** Portable **ESP32-S3 Ohmic Wire Fault Detector** using an OceanLabz ESP32-S3 DevKit-N16R8, SSD1306 I2C OLED, and Nichrome 80 test bench to detect open circuits and calculate short-circuit fault distances.
 - 📈 **Signal Processing:** [Delta Modulation & ADM Tracker](https://github.com/nischith-bv/delta-modulation-adm) — interactive Python/Matplotlib dashboard visualizing slope overload, granular noise, MSE curves, and live analytical checks.
-- 🤖 **Machine Learning / RL:**.[Machine Learning](https://github.com/nischith-bv/Lunar_Lander_ml) Autonomous spacecraft landing agent in **Gymnasium's LunarLander-v3** trained with **Stable-Baselines3 (PPO)** and custom reward shaping.
+- 🤖 **Machine Learning / RL:**[Machine Learning](https://github.com/nischith-bv/Lunar_Lander_ml) Autonomous spacecraft landing agent in **Gymnasium's LunarLander-v3** trained with **Stable-Baselines3 (PPO)** and custom reward shaping.
 - 💻 **VLSI & Tools Prep:** Building foundational scripts in **Python, Tkinter, Perl, Verilog, and VHDL** (including a 32-bit register and bitmask visualizer).
 
 ---
