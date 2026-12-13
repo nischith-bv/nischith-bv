@@ -23,7 +23,7 @@
 | Project | Domain | Description |
 |---|---|---|
 | [`delta-modulation-adm`](https://github.com/nischith-bv/delta-modulation-adm) | DSP / Comm | Interactive DM & ADM simulation with real-time sliders, Butterworth LPF reconstruction, and distortion classification |
-| [`<exact-repo-name>`](https://github.com/nischith-bv/Lunar_Lander_ml) | Reinforcement Learning | PPO-trained agent in `LunarLander-v3` with custom reward shaping |
+| [`Lunar_Lander_ml`](https://github.com/nischith-bv/Lunar_Lander_ml) | Reinforcement Learning | PPO-trained agent in `LunarLander-v3` with custom reward shaping |
 | `esp32s3-ohmic-wire-fault-detector` *(coming soon)* | Embedded Systems | Portable wire fault detector using resistance gradients on Nichrome 80 wire with OLED readout |
 ### Let's Connect
 - GitHub: [@nischith-bv](https://github.com/nischith-bv)
