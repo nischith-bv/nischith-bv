@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Nischith B V 👋
 
-<!--
-**nischith-bv/nischith-bv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year **Electronics and Communication Engineering (ECE)** student at **SJCIT**, focused on **embedded systems, digital signal processing, machine learning, and VLSI/EDA fundamentals**. I enjoy building verifiable hardware prototypes and interactive simulation tools that bridge theory and real-world behavior.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Building & Working On
+- 🔭 **Embedded Hardware:** Portable **ESP32-S3 Ohmic Wire Fault Detector** using an OceanLabz ESP32-S3 DevKit-N16R8, SSD1306 I2C OLED, and Nichrome 80 test bench to detect open circuits and calculate short-circuit fault distances.
+- 📈 **Signal Processing:** [Delta Modulation & ADM Tracker](https://github.com/nischith-bv/delta-modulation-adm) — interactive Python/Matplotlib dashboard visualizing slope overload, granular noise, MSE curves, and live analytical checks.
+- 🤖 **Machine Learning / RL:** Autonomous spacecraft landing agent in **Gymnasium's LunarLander-v3** trained with **Stable-Baselines3 (PPO)** and custom reward shaping.
+- 💻 **VLSI & Tools Prep:** Building foundational scripts in **Python, Tkinter, Perl, Verilog, and VHDL** (including a 32-bit register and bitmask visualizer).
+
+---
+
+### Technical Stack
+- **Languages:** Python, C++, Verilog, VHDL, Perl, JavaScript
+- **Hardware & Simulation:** ESP32-S3, SSD1306 OLED (I2C), Falstad, PlatformIO
+- **Libraries & Tools:** NumPy, SciPy, Matplotlib, Tkinter, Stable-Baselines3, Gymnasium, Three.js, VS Code, Git/GitHub
+
+---
+
+### Featured Repositories
+| Project | Domain | Description |
+|---|---|---|
+| [`delta-modulation-adm`](https://github.com/nischith-bv/delta-modulation-adm) | DSP / Comm | Interactive DM & ADM simulation with real-time sliders, Butterworth LPF reconstruction, and distortion classification |
+| `esp32s3-ohmic-wire-fault-detector` *(coming soon)* | Embedded Systems | Portable wire fault detector using resistance gradients on Nichrome 80 wire with OLED readout |
+| `lunarlander-ppo` *(coming soon)* | Reinforcement Learning | PPO-trained agent in `LunarLander-v3` with custom reward shaping |
+
+---
+
+### Let's Connect
+- GitHub: [@nischith-bv](https://github.com/nischith-bv)
