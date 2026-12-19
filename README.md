@@ -7,7 +7,7 @@
 ### What I'm Building & Working On
 - 🔭 **Embedded Hardware:** Portable **ESP32-S3 Ohmic Wire Fault Detector** using an OceanLabz ESP32-S3 DevKit-N16R8, SSD1306 I2C OLED, and Nichrome 80 test bench to detect open circuits and calculate short-circuit fault distances.
 - 📈 **Signal Processing:** [Delta Modulation & ADM Tracker](https://github.com/nischith-bv/delta-modulation-adm) — interactive Python/Matplotlib dashboard visualizing slope overload, granular noise, MSE curves, and live analytical checks.
-- 🤖 **Machine Learning / RL:**[Lunar Lander ](https://github.com/nischith-bv/Lunar_Lander_ml) Autonomous spacecraft landing agent in **Gymnasium's LunarLander-v3** trained with **Stable-Baselines3 (PPO)** and custom reward shaping.
+- 🤖 **Machine Learning / RL:** [Lunar Lander](https://github.com/nischith-bv/Lunar_Lander_ml) — autonomous spacecraft landing agent in **Gymnasium's LunarLander-v3** trained with **Stable-Baselines3 (PPO)** and custom reward shaping.
 - 💻 **VLSI & Tools Prep:** Building foundational scripts in **Python, Tkinter, Perl, Verilog, and VHDL** (including a 32-bit register and bitmask visualizer).
 
 ---
@@ -25,5 +25,6 @@
 | [`delta-modulation-adm`](https://github.com/nischith-bv/delta-modulation-adm) | DSP / Comm | Interactive DM & ADM simulation with real-time sliders, Butterworth LPF reconstruction, and distortion classification |
 | [`Lunar_Lander_ml`](https://github.com/nischith-bv/Lunar_Lander_ml) | Reinforcement Learning | PPO-trained agent in `LunarLander-v3` with custom reward shaping |
 | `esp32s3-ohmic-wire-fault-detector` *(coming soon)* | Embedded Systems | Portable wire fault detector using resistance gradients on Nichrome 80 wire with OLED readout |
+
 ### Let's Connect
 - GitHub: [@nischith-bv](https://github.com/nischith-bv)
